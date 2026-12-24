@@ -1,45 +1,26 @@
-# Hi, I'm Orjuwan 👋
+![Orjuwan Almotarafi — Artificial Intelligence, Data Analytics and Technology Consulting](assets/header.png)
 
-I'm a Computer Science and AI graduate from Queen Mary University of London. I'm interested in AI, machine learning, and building practical applications.
+I’m Orjuwan. I graduated from **Queen Mary University of London** with a BSc (Hons) in Computer Science and Artificial Intelligence. I’m interested in technology consulting, especially how teams decide whether a model is reliable enough to use in practice.
 
-## About Me
+[Portfolio](https://orjuwanalmotarafi.com/) · [LinkedIn](https://www.linkedin.com/in/orjuwan-almotarafi-909387251/)
 
-- 🔭 I'm working on improving my projects and building my GitHub portfolio.
-- 👯 I'm open to collaborating on AI and Python projects.
-- 🤝 I'm looking for help with model deployment and writing better code.
-- 🌱 I'm learning more about generative AI and AI agents.
-- 💬 Ask me about Python, machine learning, or any of my projects.
-- ⚡ I've built a racing game and programmed a robot car to avoid obstacles.
+## Selected projects
 
-## Tech Stack
+### [London Air Monitor](https://github.com/orjwn/aqi-monitor)
 
-**Development**
+How well can we forecast London’s PM₂.₅ levels when station readings arrive two days late? I compared Random Forest, LSTM and hybrid forecasts against a simple baseline that carries the last reading forward. The **LSTM had the lowest mean absolute error** in the simulated 48-hour delay test.
 
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi)
-![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white)
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
+### [Smart Identity Recognition](https://github.com/orjwn/smart-identity-recognition-system)
 
-**AI and Data**
+For my final-year project, I built a local airport kiosk prototype that matches a live camera feed to enrolled demo identities. The React interface displays simulated travel records, while FastAPI streams recognition updates from the backend.
 
-![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white)
-![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white)
-![nVIDIA](https://img.shields.io/badge/cuda-000000.svg?style=for-the-badge&logo=nVIDIA&logoColor=green)
-![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white)
-![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white)
+### [MindSync](https://github.com/orjwn/MindSync-StressPredictor)
 
-**Tools and Platforms**
+I built a Streamlit dashboard to explore how calendar event descriptions and scheduling patterns relate to predicted stress levels. Demo mode lets you try the workflow with sample events without connecting a Google account.
 
-![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-![Raspberry Pi](https://img.shields.io/badge/-Raspberry_Pi-C51A4A?style=for-the-badge&logo=Raspberry-Pi)
-![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white)
-![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
+## Technical skills
 
-## Connect
+- **Machine learning and computer vision** · scikit-learn, PyTorch, OpenCV, FAISS
+- **Data analysis and visualisation** · Python, pandas, NumPy, Matplotlib, Streamlit
+- **Application development** · FastAPI, React, TypeScript, Java, JavaFX
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/orjuwan-almotarafi-909387251) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:o.almotarafi@gmail.com)
