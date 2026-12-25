@@ -4,6 +4,8 @@ I’m Orjuwan. I graduated from **Queen Mary University of London** with a BSc (
 
 [Portfolio](https://orjuwanalmotarafi.com/) · [LinkedIn](https://www.linkedin.com/in/orjuwan-almotarafi-909387251/)
 
+![](brand/icons/divider.svg)
+
 ## Selected projects
 
 ### [London Air Monitor](https://github.com/orjwn/aqi-monitor)
@@ -18,9 +20,10 @@ For my final-year project, I built a local airport kiosk prototype that matches 
 
 I built a Streamlit dashboard to explore how calendar event descriptions and scheduling patterns relate to predicted stress levels. Demo mode lets you try the workflow with sample events without connecting a Google account.
 
+![](brand/icons/divider.svg)
+
 ## Technical skills
 
 - **Machine learning and computer vision** · scikit-learn, PyTorch, OpenCV, FAISS
 - **Data analysis and visualisation** · Python, pandas, NumPy, Matplotlib, Streamlit
 - **Application development** · FastAPI, React, TypeScript, Java, JavaFX
-
