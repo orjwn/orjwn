@@ -28,14 +28,3 @@ I built a Streamlit dashboard to explore how calendar event descriptions and sch
 - **Data analysis and visualisation** · Python, pandas, NumPy, Matplotlib, Streamlit
 - **Application development** · FastAPI, React, TypeScript, Java, JavaFX
 
-## Contribution Activity
-
-<picture>
-  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/orjwn/orjwn/main/brand/activity/calendar-mobile.svg">
-  <img src="brand/activity/calendar.svg" alt="GitHub contribution calendar for orjwn, from dark purple for no activity to pale lavender for the highest activity.">
-</picture>
-
-<picture>
-  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/orjwn/orjwn/main/brand/activity/languages-mobile.svg">
-  <img src="brand/activity/languages.svg" alt="Public project and star counts with the top four languages by code bytes, excluding forks and this profile.">
-</picture>
