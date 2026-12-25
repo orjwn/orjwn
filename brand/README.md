@@ -22,3 +22,11 @@ Copy the numbered SVG to the project's `docs/oa-cover.svg` and edit the starter 
 Add the number, title and subtitle to [projects.json](projects.json) before using `node generate.mjs --all`. This rebuilds all listed headers, social cards and slides, including the profile. Copy the profile PNG to `../assets/header.png` and refresh each repository copy after changes. Workflow diagrams and technical badges are curated separately from the cover generator.
 
 The current order is London Air Monitor, Smart Identity, MindSync, Horse Race Simulator, Personal Portfolio and Hangman. Paths in `diagrams/` follow the same numbering. Font licences are included alongside the WOFF files.
+
+## Contribution Activity
+
+[Refresh profile activity](https://github.com/orjwn/orjwn/actions/workflows/activity.yml) runs daily at 03:23 UTC and supports manual runs. GitHub supplies the calendar window, daily counts and intensity quartiles. The workflow uses the repository token and includes only activity GitHub makes visible to that token. No personal access token is needed.
+
+The second card counts owned public non-fork repositories other than the profile, sums their stars and ranks languages by their share of all code bytes. The four largest shares may sum to less than 100%.
+
+Edit the named colours or the ordered `activity.levels` references in [design-tokens.json](design-tokens.json). The [generator](activity.mjs) renders desktop and mobile SVGs with the bundled fonts. To refresh locally, run `npm ci --ignore-scripts` and `node activity.mjs` in this directory with GitHub CLI authenticated. An account token may see additional private activity. Use the workflow for the public version.
