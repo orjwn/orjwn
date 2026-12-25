@@ -21,7 +21,7 @@ Copy the numbered SVG to the project's `docs/oa-cover.svg` and edit the starter 
 
 Add the number, title and subtitle to [projects.json](projects.json) before using `node generate.mjs --all`. This rebuilds all listed headers, social cards and slides, including the profile. Copy the profile PNG to `../assets/header.png` and refresh each repository copy after changes. Workflow diagrams and technical badges are curated separately from the cover generator.
 
-The current order is London Air Monitor, Smart Identity, MindSync, Horse Race Simulator, Personal Portfolio and Hangman. Paths in `diagrams/` follow the same numbering. Font licences are included alongside the WOFF files.
+The current order is Hangman, Horse Race Simulator, Personal Portfolio, London Air Monitor, MindSync and Smart Identity. Paths in `diagrams/` follow the same numbering. Font licences are included alongside the WOFF files.
 
 ## Contribution Activity
 

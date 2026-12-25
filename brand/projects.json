@@ -6,32 +6,32 @@
   ],
   [
     "1",
-    "London Air Monitor",
-    "Time series forecasting"
+    "Hangman",
+    "Python development"
   ],
   [
     "2",
-    "Smart Identity",
-    "Computer vision"
-  ],
-  [
-    "3",
-    "MindSync",
-    "Machine learning"
-  ],
-  [
-    "4",
     "Horse Race Simulator",
     "Java development"
   ],
   [
-    "5",
+    "3",
     "Personal Portfolio",
     "Web development"
   ],
   [
+    "4",
+    "London Air Monitor",
+    "Time series forecasting"
+  ],
+  [
+    "5",
+    "MindSync",
+    "Machine learning"
+  ],
+  [
     "6",
-    "Hangman",
-    "Python development"
+    "Smart Identity",
+    "Computer vision"
   ]
 ]
