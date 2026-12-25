@@ -1,6 +1,6 @@
 ![Orjuwan Almotarafi — Artificial Intelligence, Data Analytics and Technology Consulting](assets/header.png)
 
-I’m Orjuwan. I graduated from **Queen Mary University of London** with a BSc (Hons) in Computer Science and Artificial Intelligence. I’m interested in technology consulting, especially how teams decide whether a model is reliable enough to use in practice.
+I’m Orjuwan, a **Computer Science and Artificial Intelligence graduate from Queen Mary University of London** with experience in AI, data analytics, automation and software development. I’m interested in how businesses choose, adopt and measure the impact of technology, particularly in technology consulting, technology sales and digital transformation.
 
 [Portfolio](https://orjuwanalmotarafi.com/) · [LinkedIn](https://www.linkedin.com/in/orjuwan-almotarafi-909387251/)
 
