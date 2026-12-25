@@ -4,24 +4,6 @@ I’m Orjuwan, a **Computer Science and Artificial Intelligence graduate from Qu
 
 [Portfolio](https://orjuwanalmotarafi.com/) · [LinkedIn](https://www.linkedin.com/in/orjuwan-almotarafi-909387251/)
 
-![](brand/icons/divider.svg)
-
-## Selected projects
-
-### [London Air Monitor](https://github.com/orjwn/aqi-monitor)
-
-How well can we forecast London’s PM₂.₅ levels when station readings arrive two days late? I compared Random Forest, LSTM and hybrid forecasts against a simple baseline that carries the last reading forward. The **LSTM had the lowest mean absolute error** in the simulated 48-hour delay test.
-
-### [Smart Identity Recognition](https://github.com/orjwn/smart-identity-recognition-system)
-
-For my final-year project, I built a local airport kiosk prototype that matches a live camera feed to enrolled demo identities. The React interface displays simulated travel records, while FastAPI streams recognition updates from the backend.
-
-### [MindSync](https://github.com/orjwn/MindSync-StressPredictor)
-
-I built a Streamlit dashboard to explore how calendar event descriptions and scheduling patterns relate to predicted stress levels. Demo mode lets you try the workflow with sample events without connecting a Google account.
-
-![](brand/icons/divider.svg)
-
 ## Technical skills
 
 - **Machine learning and computer vision** · scikit-learn, PyTorch, OpenCV, FAISS
